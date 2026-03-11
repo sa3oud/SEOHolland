@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyC1Ilki8kk3xl6Y100BKoGug9HMF7PE9zA</string>
+	<key>GCM_SENDER_ID</key>
+	<string>412143648903</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.SEOHolland.app.SEOHolland</string>
+	<key>PROJECT_ID</key>
+	<string>seoholland-62541</string>
+	<key>STORAGE_BUCKET</key>
+	<string>seoholland-62541.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:412143648903:ios:2e9893a2fc77d1493e7822</string>
+</dict>
+</plist>
